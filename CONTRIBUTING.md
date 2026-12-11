@@ -7,10 +7,10 @@ pull requests, to any of the three project repos:
   PRs against branch **`joan/latest-clean-test`** (the working history;
   `master` receives only device-verified fixes — see README "Branches").
   Board DTS, drivers, defconfig — anything that moves the LG V30 (`joan`)
-  toward booting mainline/postmarketOS with working peripherals (current
+  toward booting mainline/Nura (postmarketOS) with working peripherals (current
   wishlist: Wi-Fi WCN3990/ath10k-SNOC, A540 GPU runtime PM, charging,
   suspend/resume — see README "Work parcels").
-- **postmarketOS port** — [`ShapeShifter499/pmaports-lge-joan`](https://github.com/ShapeShifter499/pmaports-lge-joan),
+- **Nura (postmarketOS) port** — [`ShapeShifter499/pmaports-lge-joan`](https://github.com/ShapeShifter499/pmaports-lge-joan),
   PRs against branch **`device-lge-joan`** (a pmaports fork; shaped to
   become the upstream pmaports MR).
 - **Harness/docs** — this repo. Tooling, initramfs, documentation,

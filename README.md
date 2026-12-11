@@ -8,7 +8,7 @@ on the project repos — see [CONTRIBUTING.md](CONTRIBUTING.md):
 - [`linux-lg-v30-joan`](https://github.com/ShapeShifter499/linux-lg-v30-joan)
   — the kernel (see [branches](#branches) below);
 - [`pmaports-lge-joan`](https://github.com/ShapeShifter499/pmaports-lge-joan)
-  — the postmarketOS device port, kept as a pmaports fork so it can become
+  — the Nura (postmarketOS) device port, kept as a pmaports fork so it can become
   the upstream pmaports merge request. The active branch is
   `joan/readme-build-guide` plus feature branches (see
   [Branches](#branches)); the default branch `device-lge-joan` is stale.
@@ -25,7 +25,7 @@ those are not publicly accessible and nothing essential lives only there.
 ## Goal
 
 Boot modern mainline Linux on Lance's LG V30 **US998**. First userspace
-target: postmarketOS. Stretch: AOSP-on-mainline. The phone's daily driver is
+target: Nura (the new name of postmarketOS). Stretch: AOSP-on-mainline. The phone's daily driver is
 LineageOS 22.2 (Android 15 on downstream 4.4) — the port never touches that
 install: test kernels boot tethered (`fastboot boot`, RAM-only) or from the
 recovery partition.
@@ -45,7 +45,7 @@ evidence in these repos.
   `lge` on 2026-10-03). `master` and `joan/latest-clean-test` were both at
   `dc9c6692dbfb` (2026-10-25). Some old commit hashes in these docs predate a
   history rewrite: [`docs/kernel-history-rewrite.md`](docs/kernel-history-rewrite.md).
-- **postmarketOS:** pmaports `linux-lg-joan` 7.3.0_rc6 r6 and `device-lg-joan`
+- **Nura (postmarketOS):** pmaports `linux-lg-joan` 7.3.0_rc6 r6 and `device-lg-joan`
   r29 on branch `joan/readme-build-guide` (2026-10-11); packages are named
   `lg-joan` since 2026-10-03.
 - **Boots to Phosh** from microSD with 0 failed units on the matrix's
@@ -135,7 +135,7 @@ Don't rebase or amend another contributor's commits. (Older docs describe
 commit hashes in older docs predate a history rewrite; see
 [`docs/kernel-history-rewrite.md`](docs/kernel-history-rewrite.md).)
 
-postmarketOS ([`pmaports-lge-joan`](https://github.com/ShapeShifter499/pmaports-lge-joan)),
+Nura ([`pmaports-lge-joan`](https://github.com/ShapeShifter499/pmaports-lge-joan)),
 state on 2026-10-27:
 
 - **`joan/readme-build-guide`** — the active branch: `linux-lg-joan`
